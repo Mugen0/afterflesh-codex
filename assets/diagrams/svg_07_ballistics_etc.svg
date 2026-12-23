@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680">
+  <defs>
+    <style>
+      .bg { fill: #090d13; }
+      .grid { stroke: rgba(238,241,246,0.045); stroke-width: 1; }
+      .panel { fill: #101620; stroke: rgba(238,241,246,0.16); stroke-width: 1; }
+      .t-mono { font-family: 'Space Grotesk', 'Consolas', monospace; fill: #7c8aa0; font-size: 10.5px; letter-spacing: 1.2px; }
+      .t-head { font-family: 'Saira', 'Noto Sans SC', sans-serif; fill: #eef1f6; font-size: 17px; font-weight: 700; }
+      .t-name { font-family: 'Saira', 'Noto Sans SC', sans-serif; fill: #eef1f6; font-size: 14px; font-weight: 700; }
+      .t-sm { font-family: 'Noto Sans SC', sans-serif; fill: #b4bfcf; font-size: 11px; }
+      .wf { fill: rgba(238,241,246,0.06); stroke: #eef1f6; stroke-width: 1.5; }
+    </style>
+    <pattern id="wpnGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" class="grid" fill="none"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="680" class="bg"/>
+  <rect width="1280" height="680" fill="url(#wpnGrid)"/>
+  <rect x="18" y="18" width="1244" height="644" fill="none" stroke="rgba(238,241,246,0.22)" stroke-width="1.2"/>
+  <line x1="18" y1="68" x2="1262" y2="68" stroke="rgba(238,241,246,0.18)"/>
+  <rect x="34" y="34" width="10" height="18" fill="#ffb020"/>
+  <text x="54" y="48" class="t-head">FIG 6.1 // ETC 无壳电热化学弹道剖面 × 盐雾热晕衰减曲线 × 2064 旗舰武器正交线框蓝图</text>
+  <text x="954" y="47" class="t-mono">ORDNANCE ENGINEERING // CODEX-06</text>
+
+  <!-- TOP LEFT: ETC Caseless Cartridge Cross-Section -->
+  <rect x="36" y="88" width="600" height="248" class="panel"/>
+  <text x="54" y="114" class="t-mono" fill="#ffb020">A // CASELESS ETC CARTRIDGE CUTAWAY — 无壳电热化学实弹（减重 38% · 初速 +9–14%）</text>
+
+  <g transform="translate(68,148)">
+    <!-- Plasma igniter base -->
+    <rect x="0" y="24" width="44" height="64" fill="rgba(46,232,255,0.2)" stroke="#2ee8ff" stroke-width="1.6"/>
+    <path d="M44,44 L76,56 L44,68 Z" fill="#2ee8ff" opacity="0.85"/>
+    <!-- Solid propellant block (no brass case!) -->
+    <rect x="44" y="18" width="224" height="76" fill="rgba(255,176,32,0.16)" stroke="#ffb020" stroke-width="1.8" stroke-dasharray="6 3"/>
+    <!-- Sabot + Tungsten AP Core -->
+    <polygon points="268,26 322,30 344,56 322,82 268,86" fill="rgba(238,241,246,0.18)" stroke="#eef1f6" stroke-width="1.6"/>
+    <polygon points="274,40 356,56 274,72" fill="#c8ff2e" stroke="#eef1f6" stroke-width="1.2"/>
+    <!-- Labels with leader lines -->
+    <line x1="22" y1="24" x2="22" y2="-4" stroke="#2ee8ff"/><text x="0" y="-10" class="t-mono" fill="#2ee8ff">微秒脉冲电容等离子点火</text>
+    <line x1="156" y1="18" x2="156" y2="-4" stroke="#ffb020"/><text x="118" y="-10" class="t-mono" fill="#ffb020">高密度固体药柱（无黄铜壳）</text>
+    <line x1="336" y1="56" x2="380" y2="56" stroke="#c8ff2e"/>
+    <text x="386" y="42" class="t-name" fill="#c8ff2e">碳化钨穿甲弹芯</text>
+    <text x="386" y="60" class="t-sm">180 发总重：3.4 kg → 2.1 kg</text>
+    <text x="386" y="78" class="t-sm">膛压峰值削平 18% · 平均膛压 +22%</text>
+    <text x="386" y="96" class="t-mono" fill="#ff3355">热管理红线：连射 &gt;50 发警惕 280°C 自燃</text>
+
+    <!-- Bottom bar: Bangkok Lock vs Unsealed -->
+    <rect x="0" y="118" width="538" height="44" fill="#0b1017" stroke="rgba(238,241,246,0.14)"/>
+    <text x="14" y="136" class="t-mono" fill="#eef1f6">《曼谷—赫尔辛基宪章》限流锁：650 RPM + 非穿防暴上限  |  日内瓦声纹芯片：压电硬件时间戳</text>
+    <text x="14" y="154" class="t-mono" fill="#c8ff2e">拆封党（UNSEALED）旁路焊桥：射速 +15% · 绕过限流锁 · 膛温过载提前</text>
+  </g>
+
+  <!-- TOP RIGHT: Thermal Blooming vs Kinetic Retention Graph -->
+  <rect x="652" y="88" width="592" height="248" class="panel"/>
+  <text x="670" y="114" class="t-mono" fill="#2ee8ff">B // 海港盐雾雨夜能量衰减对比（实弹动能 vs 便携激光热晕效应）</text>
+
+  <g transform="translate(706,136)">
+    <!-- Axes -->
+    <line x1="0" y1="156" x2="496" y2="156" stroke="#eef1f6" stroke-width="1.2"/>
+    <line x1="0" y1="12" x2="0" y2="156" stroke="#eef1f6" stroke-width="1.2"/>
+    <text x="-38" y="20" class="t-mono">100%</text>
+    <text x="-32" y="88" class="t-mono">50%</text>
+    <text x="-22" y="158" class="t-mono">0%</text>
+    <text x="0" y="174" class="t-mono">0m</text>
+    <text x="118" y="174" class="t-mono">50m</text>
+    <text x="236" y="174" class="t-mono">100m</text>
+    <text x="354" y="174" class="t-mono">150m</text>
+    <text x="466" y="174" class="t-mono">200m</text>
+    <!-- Fog threshold band -->
+    <rect x="72" y="12" width="164" height="144" fill="rgba(255,51,85,0.08)"/>
+    <text x="82" y="28" class="t-mono" fill="#ff3355">热晕溃散区 (30–100m)</text>
+    <!-- ETC Kinetic curve -->
+    <path d="M0,22 C130,26 280,36 488,52" fill="none" stroke="#c8ff2e" stroke-width="2.6"/>
+    <text x="314" y="34" class="t-sm" fill="#c8ff2e">ETC 钨芯实弹有效动能</text>
+    <!-- Portable Laser curve in salt fog -->
+    <path d="M0,24 C45,38 92,102 184,136 C280,148 390,152 488,154" fill="none" stroke="#ff3355" stroke-width="2.4" stroke-dasharray="6 4"/>
+    <text x="210" y="124" class="t-sm" fill="#ff3355">便携激光（盐雾热晕负透镜发散）</text>
+    <!-- Subsonic curve -->
+    <path d="M0,56 C140,68 300,88 488,112" fill="none" stroke="#2ee8ff" stroke-width="1.8"/>
+    <text x="336" y="92" class="t-sm" fill="#2ee8ff">亚音速隐蔽弹（零音爆）</text>
+  </g>
+
+  <!-- BOTTOM: 3 Flagship Weapons Orthographic Wireframes -->
+  <rect x="36" y="354" width="1208" height="290" class="panel"/>
+  <text x="54" y="380" class="t-mono" fill="#c8ff2e">C // 2064 FLAGSHIP ORTHOGRAPHIC WIREFRAMES — 三大代表性工程武器正交线框图</text>
+
+  <!-- Weapon 1: VESPER-90 -->
+  <g transform="translate(54,400)">
+    <rect width="380" height="226" fill="#0b1017" stroke="rgba(46,232,255,0.35)"/>
+    <text x="14" y="22" class="t-mono" fill="#2ee8ff">MERIDIAN M-LAB // 4.6×28mm ETC</text>
+    <text x="14" y="42" class="t-name">VESPER-90 静默无壳蜂群冲锋枪</text>
+    <!-- Wireframe silhouette (bullpup P90 inspired) -->
+    <g transform="translate(26,74)">
+      <!-- Top horizontal translucent mag -->
+      <rect x="46" y="0" width="176" height="14" fill="rgba(46,232,255,0.22)" stroke="#2ee8ff" stroke-width="1.4"/>
+      <!-- Receiver body -->
+      <polygon points="10,14 252,14 268,30 250,48 164,48 134,82 86,82 104,48 48,48 34,82 6,82" class="wf"/>
+      <!-- Integrated titanium-carbon baffle suppressor -->
+      <rect x="252" y="18" width="76" height="18" fill="rgba(238,241,246,0.1)" stroke="#eef1f6" stroke-width="1.6"/>
+      <line x1="270" y1="18" x2="270" y2="36" stroke="#2ee8ff" stroke-dasharray="2 2"/>
+      <line x1="292" y1="18" x2="292" y2="36" stroke="#2ee8ff" stroke-dasharray="2 2"/>
+      <line x1="314" y1="18" x2="314" y2="36" stroke="#2ee8ff" stroke-dasharray="2 2"/>
+      <!-- Dual capacitor side module -->
+      <rect x="176" y="24" width="44" height="14" fill="rgba(255,176,32,0.3)" stroke="#ffb020"/>
+    </g>
+    <text x="14" y="186" class="t-sm">50 发顶置水平弹匣 · 980 RPM (三连蜂群 1350 RPM)</text>
+    <text x="14" y="208" class="t-mono" fill="#2ee8ff">声纹衰减 -62% · 连射 40 发后陶瓷消音环达 260°C</text>
+  </g>
+
+  <!-- Weapon 2: RIME-IRON 77 -->
+  <g transform="translate(450,400)">
+    <rect width="380" height="226" fill="#0b1017" stroke="rgba(255,51,85,0.35)"/>
+    <text x="14" y="22" class="t-mono" fill="#ff3355">RIME-IRON WORKS // 9.3×64mm APDS</text>
+    <text x="14" y="42" class="t-name">凛铁-77 反义体穿甲栓动步枪（伊琳娜）</text>
+    <!-- Wireframe silhouette (heavy anti-materiel bolt rifle) -->
+    <g transform="translate(18,74)">
+      <!-- Heavy scope -->
+      <rect x="96" y="0" width="94" height="14" rx="4" fill="rgba(238,241,246,0.12)" stroke="#eef1f6"/>
+      <!-- Stock & Chassis -->
+      <polygon points="4,28 84,22 204,22 214,42 156,42 146,72 126,72 132,44 74,44 58,68 4,68" class="wf"/>
+      <!-- Heavy free-float barrel + dual-baffle brake -->
+      <rect x="204" y="24" width="108" height="10" class="wf"/>
+      <rect x="312" y="20" width="32" height="18" fill="rgba(255,51,85,0.22)" stroke="#ff3355" stroke-width="1.5"/>
+      <!-- Bolt handle & 5-rd mag -->
+      <circle cx="136" cy="34" r="5" fill="#ff3355"/>
+      <rect x="162" y="42" width="28" height="28" fill="rgba(255,176,32,0.22)" stroke="#ffb020"/>
+    </g>
+    <text x="14" y="186" class="t-sm">纯机械大栓零电子回路（免疫 HPM）· 115 伤 / 0.985 穿甲</text>
+    <text x="14" y="208" class="t-mono" fill="#ff3355">净重 6.8 kg · 贯通 16mm 碳陶甲板 · 需 NOCTUA 脊架</text>
+  </g>
+
+  <!-- Weapon 3: WELD-ARC S -->
+  <g transform="translate(846,400)">
+    <rect width="380" height="226" fill="#0b1017" stroke="rgba(200,255,46,0.35)"/>
+    <text x="14" y="22" class="t-mono" fill="#c8ff2e">M-LAB / UNSEALED // 12GA CONDUCTIVE</text>
+    <text x="14" y="42" class="t-name">焊弧-S 脉冲电容拆解霰弹枪（周野）</text>
+    <!-- Wireframe silhouette (short tactical shotgun + underbarrel supercap coils) -->
+    <g transform="translate(24,74)">
+      <polygon points="10,24 226,24 236,42 144,42 124,76 96,76 110,44 54,44 38,68 10,68" class="wf"/>
+      <rect x="226" y="24" width="76" height="12" class="wf"/>
+      <!-- Exposed underbarrel copper supercap coils -->
+      <rect x="166" y="42" width="122" height="20" fill="rgba(255,176,32,0.2)" stroke="#ffb020" stroke-width="1.5"/>
+      <line x1="184" y1="42" x2="184" y2="62" stroke="#c8ff2e" stroke-width="2"/>
+      <line x1="202" y1="42" x2="202" y2="62" stroke="#c8ff2e" stroke-width="2"/>
+      <line x1="220" y1="42" x2="220" y2="62" stroke="#c8ff2e" stroke-width="2"/>
+      <line x1="238" y1="42" x2="238" y2="62" stroke="#c8ff2e" stroke-width="2"/>
+      <line x1="256" y1="42" x2="256" y2="62" stroke="#c8ff2e" stroke-width="2"/>
+      <!-- Electric arc jump -->
+      <polyline points="304,30 320,20 326,38 342,26" fill="none" stroke="#2ee8ff" stroke-width="2.2"/>
+    </g>
+    <text x="14" y="186" class="t-sm">6 发 · 导电钢珠 + 石墨烯超容微电弧 · 致机械 1.5s 短路僵直</text>
+    <text x="14" y="208" class="t-mono" fill="#c8ff2e">0.45s 电容回充 · 蓝白电弧暴露位置 2s（机械克星）</text>
+  </g>
+</svg>

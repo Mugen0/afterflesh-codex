@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760">
+  <defs>
+    <style>
+      .bg { fill: #090d13; }
+      .card { fill: #101620; stroke: rgba(238,241,246,0.18); stroke-width: 1.1; }
+      .card-ug { fill: #121319; stroke: rgba(255,176,32,0.28); stroke-width: 1.1; }
+      .t-mono { font-family: 'Space Grotesk', 'Consolas', monospace; fill: #7c8aa0; font-size: 10.5px; letter-spacing: 1.3px; }
+      .t-head { font-family: 'Saira', 'Noto Sans SC', sans-serif; fill: #eef1f6; font-size: 17px; font-weight: 700; }
+      .t-name { font-family: 'Saira', 'Noto Sans SC', sans-serif; fill: #eef1f6; font-size: 14px; font-weight: 700; }
+      .t-en { font-family: 'Space Grotesk', sans-serif; fill: #8b9ab0; font-size: 10px; letter-spacing: 1px; }
+      .t-desc { font-family: 'Noto Sans SC', sans-serif; fill: #b4bfcf; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="760" class="bg"/>
+  <rect x="18" y="18" width="1244" height="724" fill="none" stroke="rgba(238,241,246,0.22)" stroke-width="1.2"/>
+  <line x1="18" y1="68" x2="1262" y2="68" stroke="rgba(238,241,246,0.18)"/>
+  <rect x="34" y="34" width="10" height="18" fill="#ffb020"/>
+  <text x="54" y="48" class="t-head">FIG 2.2 // 借壳纪元平面视觉识别系统：五大主流超级实体 × 四大地下势力官方纹章板</text>
+  <text x="974" y="47" class="t-mono">GRAPHIC IDENTITY PLATE // CANON v3.1</text>
+
+  <!-- ROW 1: FIVE SUPER ENTITIES -->
+  <text x="38" y="96" class="t-mono" fill="#2ee8ff">SECTION A // FIVE MAINSTREAM SUPER-ENTITIES — 主流跨国巨头与中立权威纹章</text>
+
+  <!-- 1. Meridian -->
+  <g transform="translate(38,112)">
+    <rect width="230" height="290" class="card"/>
+    <rect x="14" y="14" width="202" height="154" fill="#0d1117" stroke="rgba(238,241,246,0.12)"/>
+    <!-- Dual meridian arcs + cyan axis + wing triangle -->
+    <g transform="translate(115,92)">
+      <path d="M-24,52 A46,74 0 0,1 -24,-52" fill="none" stroke="#eef1f6" stroke-width="3.2"/>
+      <path d="M24,52 A46,74 0 0,0 24,-52" fill="none" stroke="#eef1f6" stroke-width="3.2"/>
+      <line x1="0" y1="58" x2="0" y2="-46" stroke="#2ee8ff" stroke-width="1.6"/>
+      <polygon points="0,-60 -9,-42 9,-42" fill="#2ee8ff"/>
+      <circle cx="0" cy="0" r="3.5" fill="#eef1f6"/>
+    </g>
+    <text x="16" y="192" class="t-en" fill="#2ee8ff">ENTITY 01 // SINGAPORE · FOGSTRING</text>
+    <text x="16" y="214" class="t-name">MERIDIAN 子午线集团</text>
+    <text x="16" y="236" class="t-desc">54% 海底空心光纤干线 · 白鹭-V 航线</text>
+    <text x="16" y="254" class="t-desc">独家活体/连接组恒温医疗冷链牌照</text>
+    <text x="16" y="276" class="t-mono">掌舵：陈书衡（四代换壳 · 脑龄 166）</text>
+  </g>
+
+  <!-- 2. Köhler-Lloyd -->
+  <g transform="translate(282,112)">
+    <rect width="230" height="290" class="card"/>
+    <rect x="14" y="14" width="202" height="154" fill="#0d1117" stroke="rgba(238,241,246,0.12)"/>
+    <!-- Octagonal amber shield + 3 stepped depreciation bars + white rule -->
+    <g transform="translate(115,91)">
+      <polygon points="-32,-56 32,-56 56,-32 56,32 32,56 -32,56 -56,32 -56,-32" fill="none" stroke="#ffb020" stroke-width="2.6"/>
+      <line x1="-42" y1="26" x2="42" y2="26" stroke="#eef1f6" stroke-width="2.4"/>
+      <rect x="-32" y="-12" width="16" height="34" fill="#ffb020" opacity="0.55"/>
+      <rect x="-8" y="-26" width="16" height="48" fill="#ffb020" opacity="0.8"/>
+      <rect x="16" y="-40" width="16" height="62" fill="#ffb020"/>
+      <polyline points="-34,-18 -6,-30 24,-46" fill="none" stroke="#eef1f6" stroke-width="1.4" stroke-dasharray="3 2"/>
+    </g>
+    <text x="16" y="192" class="t-en" fill="#ffb020">ENTITY 02 // ZURICH · LONDON</text>
+    <text x="16" y="214" class="t-name">科勒—劳合精算联合体</text>
+    <text x="16" y="236" class="t-desc">SGI-100 原生肉身估值指数定价者</text>
+    <text x="16" y="254" class="t-desc">巨堤债、航运险与强制排异寿险</text>
+    <text x="16" y="276" class="t-mono">掌舵：汉娜·克劳斯（61 岁原生人类）</text>
+  </g>
+
+  <!-- 3. Ares-Locke -->
+  <g transform="translate(526,112)">
+    <rect width="230" height="290" class="card"/>
+    <rect x="14" y="14" width="202" height="154" fill="#0d1117" stroke="rgba(238,241,246,0.12)"/>
+    <!-- Inverted trapezoid armor frame + lime corner cut + interlocking hex nuts -->
+    <g transform="translate(115,91)">
+      <polygon points="-58,-48 38,-48 58,-28 42,50 -42,50" fill="#1c232d" stroke="#eef1f6" stroke-width="2"/>
+      <polygon points="38,-48 58,-48 58,-28" fill="#c8ff2e"/>
+      <polygon points="-28,-22 -4,-22 8,-2 -4,18 -28,18 -40,-2" fill="none" stroke="#eef1f6" stroke-width="3"/>
+      <polygon points="4,-14 28,-14 40,6 28,26 4,26 -8,6" fill="none" stroke="#c8ff2e" stroke-width="3"/>
+      <line x1="-18" y1="22" x2="18" y2="-18" stroke="#0d1117" stroke-width="4"/>
+    </g>
+    <text x="16" y="192" class="t-en" fill="#c8ff2e">ENTITY 03 // TUCSON · MOJAVE</text>
+    <text x="16" y="214" class="t-name">阿瑞斯—洛克自治系统</text>
+    <text x="16" y="236" class="t-desc">62% 港务安防机械与低端租赁义体</text>
+    <text x="16" y="254" class="t-desc">游戏内 PvE 机械敌人主要原厂产线</text>
+    <text x="16" y="276" class="t-mono">掌舵：维克托·多诺万（铁皮将军）</text>
+  </g>
+
+  <!-- 4. Geneva Provenance -->
+  <g transform="translate(770,112)">
+    <rect width="230" height="290" class="card"/>
+    <rect x="14" y="14" width="202" height="154" fill="#0d1117" stroke="rgba(238,241,246,0.12)"/>
+    <!-- Pure white ring + 3 overlapping aperture blades + cyan diamond + 12 ticks -->
+    <g transform="translate(115,91)">
+      <circle r="52" fill="none" stroke="#eef1f6" stroke-width="2.2"/>
+      <circle r="44" fill="none" stroke="rgba(238,241,246,0.3)" stroke-width="1" stroke-dasharray="3 9"/>
+      <path d="M0,-38 A38,38 0 0,1 33,19 L-14,8 Z" fill="none" stroke="#eef1f6" stroke-width="1.5"/>
+      <path d="M33,19 A38,38 0 0,1 -33,19 L6,-16 Z" fill="none" stroke="#eef1f6" stroke-width="1.5"/>
+      <path d="M-33,19 A38,38 0 0,1 0,-38 L8,14 Z" fill="none" stroke="#eef1f6" stroke-width="1.5"/>
+      <polygon points="0,-10 10,0 0,10 -10,0" fill="#2ee8ff"/>
+    </g>
+    <text x="16" y="192" class="t-en" fill="#2ee8ff">ENTITY 04 // GENEVA · MEYRIN</text>
+    <text x="16" y="214" class="t-name">日内瓦生物源验真联盟</text>
+    <text x="16" y="236" class="t-desc">硬件光学时间戳与原初 DNA 双盲认证</text>
+    <text x="16" y="254" class="t-desc">拦截非法黑胎混入拍卖行的最终闸门</text>
+    <text x="16" y="276" class="t-mono">掌舵：阿米娜·贝克尔（54 岁原生）</text>
+  </g>
+
+  <!-- 5. Tasman-Hansa -->
+  <g transform="translate(1014,112)">
+    <rect width="230" height="290" class="card"/>
+    <rect x="14" y="14" width="202" height="154" fill="#0d1117" stroke="rgba(238,241,246,0.12)"/>
+    <!-- Inverted triangle trench + 3 narrowing depth lines + solid lime anchor box -->
+    <g transform="translate(115,91)">
+      <polygon points="-56,-46 56,-46 0,54" fill="none" stroke="#eef1f6" stroke-width="2.4"/>
+      <polygon points="-46,-40 46,-40 0,44" fill="none" stroke="rgba(238,241,246,0.35)" stroke-width="1"/>
+      <line x1="-34" y1="-22" x2="34" y2="-22" stroke="#2ee8ff" stroke-width="1.8" stroke-dasharray="10 4"/>
+      <line x1="-22" y1="-4" x2="22" y2="-4" stroke="#2ee8ff" stroke-width="1.8" stroke-dasharray="8 4"/>
+      <line x1="-12" y1="14" x2="12" y2="14" stroke="#2ee8ff" stroke-width="1.8"/>
+      <rect x="-8" y="34" width="16" height="16" fill="#c8ff2e"/>
+    </g>
+    <text x="16" y="192" class="t-en" fill="#c8ff2e">ENTITY 05 // SYDNEY · STAVANGER</text>
+    <text x="16" y="214" class="t-name">塔斯曼—汉萨深海冷库</text>
+    <text x="16" y="236" class="t-desc">南太平洋「幽井」2°C 深海高压矩阵</text>
+    <text x="16" y="254" class="t-desc">托管全球逾 6 亿低收入休眠连接组</text>
+    <text x="16" y="276" class="t-mono">掌舵：索伦·林德（初代低耗永生）</text>
+  </g>
+
+  <!-- ROW 2: FOUR UNDERGROUND FACTIONS -->
+  <text x="38" y="438" class="t-mono" fill="#ff3355">SECTION B // FOUR MARGINAL &amp; UNDERGROUND FACTIONS — 边缘地下势力与暗网暗号徽记</text>
+
+  <!-- U1: Black-Womb Cartels -->
+  <g transform="translate(38,454)">
+    <rect width="288" height="264" class="card-ug"/>
+    <rect x="14" y="14" width="260" height="128" fill="#0a0c11" stroke="rgba(255,51,85,0.28)"/>
+    <g transform="translate(144,78)">
+      <!-- Broken double-helix inside biohazard containment cylinder -->
+      <rect x="-32" y="-44" width="64" height="88" rx="22" fill="none" stroke="#ff3355" stroke-width="2"/>
+      <path d="M-16,-28 C16,-14 -16,14 16,28" fill="none" stroke="#eef1f6" stroke-width="2"/>
+      <path d="M16,-28 C-16,-14 16,14 -16,28" fill="none" stroke="#ffb020" stroke-width="2" stroke-dasharray="4 3"/>
+      <line x1="-44" y1="0" x2="44" y2="0" stroke="#ff3355" stroke-width="1.2" stroke-dasharray="3 3"/>
+    </g>
+    <text x="16" y="166" class="t-en" fill="#ff3355">UNDERGROUND 01 // RED SEA · PELAGIC</text>
+    <text x="16" y="188" class="t-name">黑胎辛迪加 BLACK-WOMB</text>
+    <text x="16" y="210" class="t-desc">公海废坞非法培育无意识空白生物容器</text>
+    <text x="16" y="228" class="t-desc">疯抢「零排异原型 5D 石英冷核」</text>
+    <text x="16" y="248" class="t-mono">风险：2061 红海案 · 国际通缉</text>
+  </g>
+
+  <!-- U2: Lead-Gate & Arcana -->
+  <g transform="translate(342,454)">
+    <rect width="288" height="264" class="card-ug"/>
+    <rect x="14" y="14" width="260" height="128" fill="#0a0c11" stroke="rgba(255,176,32,0.34)"/>
+    <g transform="translate(144,78)">
+      <!-- Tarot card frame + XII Hanged inversion + copperplate geometry -->
+      <rect x="-28" y="-44" width="56" height="88" fill="none" stroke="#ffb020" stroke-width="1.8"/>
+      <rect x="-22" y="-38" width="44" height="76" fill="none" stroke="rgba(255,176,32,0.45)" stroke-width="1"/>
+      <polygon points="0,24 -16,-14 16,-14" fill="none" stroke="#eef1f6" stroke-width="1.6"/>
+      <circle cx="0" cy="-22" r="5" fill="#ffb020"/>
+      <line x1="-18" y1="-28" x2="18" y2="-28" stroke="#ffb020" stroke-width="1.2"/>
+    </g>
+    <text x="16" y="166" class="t-en" fill="#ffb020">UNDERGROUND 02 // FARADAY VAULTS</text>
+    <text x="16" y="188" class="t-name">铅门交易所 × 塔罗结社</text>
+    <text x="16" y="210" class="t-desc">法拉第笼物理断网交易 · 22 张大阿卡纳暗语</text>
+    <text x="16" y="228" class="t-desc">庇护逃亡断链孤本 · 流传「无债赎身契约」</text>
+    <text x="16" y="248" class="t-mono">代表人物：「倒吊人」铅牌-XII</text>
+  </g>
+
+  <!-- U3: Vanguard Syndicate -->
+  <g transform="translate(646,454)">
+    <rect width="288" height="264" class="card-ug"/>
+    <rect x="14" y="14" width="260" height="128" fill="#0a0c11" stroke="rgba(255,51,85,0.34)"/>
+    <g transform="translate(144,78)">
+      <!-- Sharp Broadcast V chevron + ON AIR crimson beacon -->
+      <polygon points="-44,-34 -22,-34 0,18 22,-34 44,-34 8,42 -8,42" fill="none" stroke="#eef1f6" stroke-width="2.4"/>
+      <polygon points="-14,-34 14,-34 0,-2" fill="#ff3355"/>
+      <rect x="-56" y="-44" width="14" height="6" fill="#c8ff2e"/>
+      <text x="-38" y="-38" class="t-mono" fill="#ff3355">ON AIR // S04</text>
+    </g>
+    <text x="16" y="166" class="t-en" fill="#ff3355">UNDERGROUND 03 // ZERO SPIRE</text>
+    <text x="16" y="188" class="t-name">先锋财团 &amp; 晨光复原队</text>
+    <text x="16" y="210" class="t-desc">凌晨 01:30–05:50 租用负债地标开播暗环</text>
+    <text x="16" y="228" class="t-desc">借《极斗先锋》选手回收失落 5D 石英冷核</text>
+    <text x="16" y="248" class="t-mono">营收规模：仅占子午线集团 &lt; 0.4%</text>
+  </g>
+
+  <!-- U4: Unsealed -->
+  <g transform="translate(950,454)">
+    <rect width="294" height="264" class="card-ug"/>
+    <rect x="14" y="14" width="266" height="128" fill="#0a0c11" stroke="rgba(200,255,46,0.34)"/>
+    <g transform="translate(147,78)">
+      <!-- Cracked lock / Lime-Mending seam + jagged unlock slash -->
+      <rect x="-26" y="-8" width="52" height="42" fill="none" stroke="#eef1f6" stroke-width="2.2"/>
+      <path d="M-16,-8 L-16,-24 A16,16 0 0,1 16,-24 L16,-16" fill="none" stroke="#eef1f6" stroke-width="2.2"/>
+      <polyline points="-38,24 -10,4 6,16 38,-22" fill="none" stroke="#c8ff2e" stroke-width="3"/>
+    </g>
+    <text x="16" y="166" class="t-en" fill="#c8ff2e">UNDERGROUND 04 // HUSK BAZAAR</text>
+    <text x="16" y="188" class="t-name">暗网拆封党 UNSEALED</text>
+    <text x="16" y="210" class="t-desc">绕过《曼谷宪章》扭矩与感官安全锁</text>
+    <text x="16" y="228" class="t-desc">灰市超频固件源头与底层寄壳人的暗巷医生</text>
+    <text x="16" y="248" class="t-mono">美学特征：荧光酸柠补缝 + 撕毁封签</text>
+  </g>
+</svg>

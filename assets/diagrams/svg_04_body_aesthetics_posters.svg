@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 580" width="1280" height="580">
+  <defs>
+    <style>
+      .bg { fill: #090d13; }
+      .t-mono { font-family: 'Space Grotesk', 'Consolas', monospace; letter-spacing: 1.4px; }
+      .t-disp { font-family: 'Saira', 'Noto Sans SC', sans-serif; font-weight: 800; }
+      .t-serif { font-family: 'Noto Serif SC', Georgia, serif; }
+      .t-sans { font-family: 'Noto Sans SC', 'Barlow', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="580" class="bg"/>
+  <rect x="18" y="18" width="1244" height="544" fill="none" stroke="rgba(238,241,246,0.22)" stroke-width="1.2"/>
+  <line x1="18" y1="64" x2="1262" y2="64" stroke="rgba(238,241,246,0.16)"/>
+  <rect x="34" y="32" width="10" height="18" fill="#c8ff2e"/>
+  <text x="54" y="46" class="t-disp" fill="#eef1f6" font-size="16">FIG 3.1 // 世界观平面设计三联海报：2064 三大身体美学与社会撕裂现场印刷品</text>
+  <text x="984" y="45" class="t-mono" fill="#7c8aa0" font-size="11">IN-UNIVERSE PRINT ARCHIVE</text>
+
+  <!-- POSTER 1: FLAWLESS PORCELAIN SGI-100 AD (Archival Bone White Luxury Print) -->
+  <g transform="translate(42,84)">
+    <rect width="376" height="456" fill="#eef1f6"/>
+    <rect x="12" y="12" width="352" height="432" fill="none" stroke="#0d1117" stroke-width="1.2"/>
+    <text x="28" y="42" class="t-mono" fill="#5a6578" font-size="10">FOGSTRING SOMATIC EXCHANGE // LICENSE #TPCA-04</text>
+    <line x1="28" y1="54" x2="348" y2="54" stroke="#0d1117" stroke-width="0.8"/>
+
+    <!-- Minimalist Porcelain Bust Silhouette -->
+    <circle cx="188" cy="144" r="54" fill="none" stroke="#0d1117" stroke-width="1.2"/>
+    <circle cx="188" cy="144" r="42" fill="none" stroke="#b36b00" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M168,128 Q188,108 208,128 Q212,158 188,176 Q164,158 168,128 Z" fill="#dce2ec" stroke="#0d1117" stroke-width="1.4"/>
+    <text x="150" y="148" class="t-mono" fill="#b36b00" font-size="10" font-weight="700">GRADE: TIER-S</text>
+
+    <text x="28" y="246" class="t-disp" fill="#0d1117" font-size="34">零瑕瓷皮</text>
+    <text x="28" y="272" class="t-mono" fill="#b36b00" font-size="12" font-weight="700">FLAWLESS PORCELAIN · +280%–340%</text>
+
+    <line x1="28" y1="292" x2="348" y2="292" stroke="#0d1117" stroke-width="1.6"/>
+    <text x="28" y="318" class="t-sans" fill="#232c3a" font-size="12.5">• 18–25 岁 · 零疤痕 · 零刺青 · 零紫外线斑</text>
+    <text x="28" y="340" class="t-sans" fill="#232c3a" font-size="12.5">• 日内瓦双原初 DNA/发育指纹法定背书</text>
+    <text x="28" y="362" class="t-sans" fill="#232c3a" font-size="12.5">• 2064 SGI-100 基准估值：420k–680k SDR-3</text>
+
+    <rect x="28" y="384" width="320" height="44" fill="#0d1117"/>
+    <text x="42" y="403" class="t-serif" fill="#eef1f6" font-size="12">「保护您孩子的每一寸皮肤，就是守护全家未来</text>
+    <text x="42" y="420" class="t-serif" fill="#ffb020" font-size="12">　八十年的免债信托与义体尊严。」</text>
+  </g>
+
+  <!-- POSTER 2: GHOST-SCARRING REBEL ZINE (Crimson + Cyan Street Poster) -->
+  <g transform="translate(452,84)">
+    <rect width="376" height="456" fill="#0e1218" stroke="#ff3355" stroke-width="2"/>
+    <!-- Diagonal hazard slash -->
+    <polygon points="0,0 376,0 376,74 0,118" fill="#ff3355"/>
+    <text x="24" y="46" class="t-disp" fill="#090d13" font-size="28">SCAR · NOT · SOLD</text>
+    <text x="24" y="70" class="t-mono" fill="#090d13" font-size="11" font-weight="700">2052–2064 碎壳街青年反拍宣言 // ZERO RESALE VALUE</text>
+
+    <!-- Stylized contour tattoo lines (Ghost-Scarring) -->
+    <g transform="translate(188,214)" stroke="#2ee8ff" fill="none">
+      <path d="M-128,-22 Q-70,-62 -10,-18 T118,-26" stroke-width="2.2"/>
+      <path d="M-136,4 Q-62,-38 4,10 T124,2" stroke-width="1.5" opacity="0.75"/>
+      <path d="M-122,28 Q-54,-12 18,32 T116,24" stroke-width="1.2" opacity="0.5"/>
+      <!-- Crossed barcode -->
+      <g transform="translate(-76,-12)" stroke="#eef1f6">
+        <line x1="0" y1="0" x2="0" y2="34" stroke-width="3"/>
+        <line x1="8" y1="0" x2="8" y2="34" stroke-width="1"/>
+        <line x1="16" y1="0" x2="16" y2="34" stroke-width="4"/>
+        <line x1="28" y1="0" x2="28" y2="34" stroke-width="2"/>
+        <line x1="38" y1="0" x2="38" y2="34" stroke-width="1"/>
+        <line x1="48" y1="0" x2="48" y2="34" stroke-width="3"/>
+        <line x1="-10" y1="30" x2="60" y2="4" stroke="#ff3355" stroke-width="4"/>
+      </g>
+    </g>
+
+    <text x="24" y="304" class="t-disp" fill="#eef1f6" font-size="34">我的肉身不卖！</text>
+    <text x="24" y="330" class="t-mono" fill="#2ee8ff" font-size="12">GHOST-SCARRING // 影痕纹身 · 个人做空宣言</text>
+
+    <text x="24" y="362" class="t-serif" fill="#b4bfcf" font-size="13">锁骨刺下等高线，下颌刻毁 SGI 估值，</text>
+    <text x="24" y="384" class="t-serif" fill="#b4bfcf" font-size="13">跌穿 B- 档的那一刻——</text>
+    <text x="24" y="406" class="t-serif" fill="#2ee8ff" font-size="14">这副会流血的皮囊，终于只配我自己穿。</text>
+
+    <line x1="24" y1="426" x2="352" y2="426" stroke="rgba(46,232,255,0.4)"/>
+    <text x="24" y="443" class="t-mono" fill="#7c8aa0" font-size="10">紫外墨水 · 暗巷手刺 · 拒绝上秤 · SECTOR 04</text>
+  </g>
+
+  <!-- POSTER 3: LIME-MENDING WORKSHOP SIGNAGE (Graphite + Acid Lime Industrial) -->
+  <g transform="translate(862,84)">
+    <rect width="376" height="456" fill="#121821" stroke="#c8ff2e" stroke-width="2"/>
+    <!-- Hazard top stripe -->
+    <rect x="0" y="0" width="376" height="36" fill="#c8ff2e"/>
+    <text x="20" y="24" class="t-mono" fill="#090d13" font-size="12" font-weight="700">HARBOR SAFETY SPEC // #C8FF2E POLYURETHANE</text>
+
+    <!-- Kintsugi-style cracked ceramic shoulder plate with glowing lime mend -->
+    <g transform="translate(188,164)">
+      <polygon points="-98,-72 78,-72 110,-26 88,68 -74,68 -110,16" fill="#1b2430" stroke="#eef1f6" stroke-width="2"/>
+      <!-- Glowing lime cracks -->
+      <polyline points="-70,-72 -32,-20 -58,18 -14,68" fill="none" stroke="#c8ff2e" stroke-width="4.5"/>
+      <polyline points="-32,-20 26,-10 78,-42" fill="none" stroke="#c8ff2e" stroke-width="3.2"/>
+      <polyline points="26,-10 54,32 88,24" fill="none" stroke="#c8ff2e" stroke-width="2.4"/>
+      <circle cx="-32" cy="-20" r="5" fill="#090d13" stroke="#c8ff2e" stroke-width="2"/>
+    </g>
+
+    <text x="24" y="286" class="t-disp" fill="#c8ff2e" font-size="34">酸柠补缝</text>
+    <text x="24" y="312" class="t-mono" fill="#eef1f6" font-size="12">LIME-MENDING // 115 亿寄壳工人的金缮美学</text>
+
+    <rect x="24" y="330" width="328" height="72" fill="#0b0f15" stroke="rgba(200,255,46,0.35)"/>
+    <text x="38" y="358" class="t-serif" fill="#eef1f6" font-size="14">「完整的东西用来标价，</text>
+    <text x="38" y="384" class="t-serif" fill="#c8ff2e" font-size="14">　裂开又补好的东西用来活着。」</text>
+
+    <text x="24" y="426" class="t-sans" fill="#8d9bb0" font-size="11.5">防盐雾防水 · 18m 潮汐长城同款高可视密封胶</text>
+    <text x="24" y="444" class="t-mono" fill="#c8ff2e" font-size="10">碎壳街 14 号修配铺 · 补缝免检 · 附赠康普茶一杯</text>
+  </g>
+</svg>
