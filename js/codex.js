@@ -13,6 +13,18 @@
   const wrap = (i, n) => (i + n) % n;
   let cover = 0, book = [], photo = 0;
 
+  // Render a tiny local print while waiting for a full plate, even on a deep link.
+  function placeholder(img, key) {
+    const proof=window.AF.proofs[key];
+    if(!proof || (img.complete && img.naturalWidth))return;
+    img.style.backgroundImage='url("'+proof+'")';
+    img.style.backgroundPosition='center';
+    img.style.backgroundRepeat='no-repeat';
+    img.style.backgroundSize=img.closest('.archetypes,.shell,.canvas')?'contain':'cover';
+    img.addEventListener('load',()=>{img.style.backgroundImage='';},{once:true});
+  }
+  $$('img[data-proof]').forEach(el=>placeholder(el,el.dataset.proof));
+
   // Filmstrip and swipe both drive the same, deliberately manual, cover sequence.
   function turn(to) {
     hideLens();
@@ -67,6 +79,7 @@
     canvas.classList.remove('enlarged');
     const image=$('img',canvas);
     image.src=src;
+    placeholder(image,book[photo]);
     image.alt=name+' · '+desc;
     $('#image-no').textContent='FIG. '+two(n)+'　／　'+two(photo+1)+' OF '+two(book.length);
     $('#source').href=url;
@@ -123,6 +136,7 @@
     if (!root) return;
     $$('[data-tab]',root).forEach(btn=>pressed(btn,btn.dataset.tab===id));
     $$('[data-panel]',root).forEach(p=>p.hidden=p!==panel);
+    $$('img',panel).forEach(img=>{img.fetchPriority='high'; img.loading='eager';});
   }
   function followHash() {
     const el=document.getElementById(location.hash.slice(1));
@@ -190,8 +204,14 @@
         pressed(b,Boolean(i)===list);
       });
     };
-    if (!reduce.matches && document.startViewTransition) document.startViewTransition(change);
-    else change();
+    if (!reduce.matches && document.startViewTransition) {
+      const transition=document.startViewTransition(change);
+      // Rapid switching or leaving the document may supersede the animation.
+      // The update callback still applies the chosen layout.
+      transition.ready.catch(err=>{
+        if(!['AbortError','InvalidStateError'].includes(err.name))throw err;
+      });
+    } else change();
   }
   if ($('.volumes')) selection($$('.switch button'),0);
   const actions={
